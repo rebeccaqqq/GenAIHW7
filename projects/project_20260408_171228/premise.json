@@ -1,0 +1,22 @@
+{
+  "thesis": "AI can significantly enhance the screenplay writing process through structured inputs and automated agents, but challenges remain in maintaining coherence in long-form documents.",
+  "scope": "The lecture covers the integration of AI in screenplay writing, challenges in document generation, and the structural elements of screenplays. It explicitly leaves out detailed discussion on other forms of creative writing not related to screenplays.",
+  "learning_objectives": [
+    "By the end, students will be able to describe the process of AI-assisted screenplay writing.",
+    "By the end, students will be able to identify and articulate the challenges faced by AI in generating long-form narratives.",
+    "By the end, students will be able to utilize AI agents to assist in creating and drafting screenplay components."
+  ],
+  "target_audience": "This lecture is designed for aspiring screenwriters, filmmakers, and students in creative writing who have a fundamental understanding of screenplay structures.",
+  "prerequisite_knowledge": [
+    "Basics of screenplay writing",
+    "Fundamentals of AI and its applications in creative domains"
+  ],
+  "core_question": "How can AI reshape the traditional processes of screenplay writing while addressing inherent challenges in long-form narrative coherence?",
+  "significance": "As AI continues to evolve, understanding its role in creative industries is crucial for future storytellers and content creators, making this discussion relevant amid growing technological integration.",
+  "key_terms": [
+    "AI in screenwriting",
+    "Context drift",
+    "Premise.json",
+    "Narrative arc"
+  ]
+}

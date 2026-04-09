@@ -1,0 +1,12 @@
+# Core AI client
+openai>=1.30.0
+
+# PDF → image rasterisation (also needs poppler — see README)
+pdf2image>=1.17.0
+Pillow>=10.0.0
+
+# Text-to-speech (free, no API key needed)
+edge-tts>=6.1.9
+
+# gTTS is a free fallback if edge-tts is unavailable
+gTTS>=2.5.0

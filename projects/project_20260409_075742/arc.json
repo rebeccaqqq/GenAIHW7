@@ -1,0 +1,49 @@
+{
+  "overall_flow": "The lecture begins by establishing the presence of AI in screenwriting, highlighting both its potential and the challenges it faces in coherence and narrative structure. As the discussion deepens, it presents how AI can generate screenplay components through structured methodologies, building tension around the limitations of AI and introducing various agents that assist in the screenplay creation process. The lecture culminates in real-world applications and concludes with an empowering call to application, depicting how these methods can extend beyond screenwriting into other document types.",
+  "phases": [
+    {
+      "name": "Hook & Context",
+      "slide_range": "slides 1-2",
+      "purpose": "To introduce AI's role in screenwriting and its applications, engaging the audience's interest in technology and creativity.",
+      "key_ideas": [
+        "AI's influence on screenwriting",
+        "Agentic flow and long document creation"
+      ]
+    },
+    {
+      "name": "Identifying Challenges",
+      "slide_range": "slides 3-4",
+      "purpose": "To build a clear understanding of the difficulties AI faces with long-form coherence in screenplays, emphasizing the need for structured approaches.",
+      "key_ideas": [
+        "Context drift",
+        "Hierarchical structure of screenplays"
+      ]
+    },
+    {
+      "name": "Exploration of AI Tools",
+      "slide_range": "slides 5-15",
+      "purpose": "To illustrate the specific AI agents used in screenplay writing, detailing their workflow and the data structures they utilize.",
+      "key_ideas": [
+        "Premise, Arc, and Scenes agents",
+        "JSON structures for screenplay elements"
+      ]
+    },
+    {
+      "name": "Enhancing Creativity",
+      "slide_range": "slides 16-18",
+      "purpose": "To demonstrate how enhancement agents improve screenplay generation and discuss applications beyond screenwriting, empowering audience creativity.",
+      "key_ideas": [
+        "Enhancement agents",
+        "Generalization to other document types"
+      ]
+    }
+  ],
+  "conceptual_progression": "The complexity shifts from a broad overview of AI capabilities and challenges in screenwriting to detailed workings of specific tools and structures, which solidify understanding and pave the way for practical applications.",
+  "narrative_tension": "The core question revolves around how AI can effectively contribute to the coherent generation of long-form narratives within screenwriting, while still facing significant challenges.",
+  "resolution": "The lecture resolves the tension by showcasing the hierarchical structures and AI agents that collaboratively support the screenplay creation process, ultimately leading to broader applications of these methodologies.",
+  "transitions": "Transitions are marked by a gradual shift from establishing the thematic context of AI in screenwriting to exploring detailed examples of AI agents and their functionalities, culminating in practical applications.",
+  "callback_moments": [
+    "slide 10 builds on the premise agent introduced in slide 6",
+    "slide 14 revisits key elements of sequences discussed earlier in slide 12"
+  ]
+}

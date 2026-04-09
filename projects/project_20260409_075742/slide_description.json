@@ -1,0 +1,293 @@
+[
+  {
+    "slide_number": 1,
+    "title": "AI Screenplays",
+    "main_topic": "The use of AI in creating screenplays and its representation in popular media.",
+    "key_points": [
+      "AI's role in screenwriting",
+      "Cultural depiction of AI in animation"
+    ],
+    "visual_elements": "An animated depiction of a character in an office setting with trophies and an AI robot character, featuring a backdrop of Hollywood.",
+    "relationship_to_previous": "Opening slide",
+    "concepts_introduced": [
+      "AI in screenwriting",
+      "Cultural commentary on AI"
+    ]
+  },
+  {
+    "slide_number": 2,
+    "title": "Generating Long Documents",
+    "main_topic": "Exploring how AI can be utilized to create long text documents such as screenplays.",
+    "key_points": [
+      "AI can be used to generate long, cohesive text documents",
+      "Includes books, reports, and screenplays",
+      "Building an agentic flow to generate screenplays for movies",
+      "This architecture can also apply to other long text documents"
+    ],
+    "visual_elements": "text only",
+    "relationship_to_previous": "Follows the introduction of AI in screenwriting by discussing its practical applications.",
+    "concepts_introduced": [
+      "Agentic flow",
+      "Screenplay generation architecture"
+    ]
+  },
+  {
+    "slide_number": 3,
+    "title": "Challenge: \"One-Shot\" Long-Form",
+    "main_topic": "The challenges faced by AI in generating coherent long-form documents in a single attempt.",
+    "key_points": [
+      "It is difficult for an AI to generate a coherent document in one shot.",
+      "Local vs global context: AI excels in small parts, but struggles to maintain coherence across the entire document.",
+      "AI may become lost in the middle or experience context drift, leading to hallucinations or loss of focus."
+    ],
+    "visual_elements": "text only",
+    "relationship_to_previous": "Builds on the discussion about AI's capabilities in generating long documents by highlighting specific challenges.",
+    "concepts_introduced": [
+      "Local vs global context",
+      "Context drift"
+    ]
+  },
+  {
+    "slide_number": 4,
+    "title": "Movie Screenplays",
+    "main_topic": "An overview of the elements and hierarchical structure inherent in movie screenplays.",
+    "key_points": [
+      "Screenplays have many different elements that AI needs to capture",
+      "Hierarchical structure of a screenplay includes premise, story arc, sequences, and scenes"
+    ],
+    "visual_elements": "text only",
+    "relationship_to_previous": "Follows the discussion on AI's challenges in generating coherent documents by introducing specific screenplay elements the AI should recognize.",
+    "concepts_introduced": [
+      "Story shape",
+      "Sequence goals"
+    ]
+  },
+  {
+    "slide_number": 5,
+    "title": "Screenplay Flow",
+    "main_topic": "Illustration of the flow and structure of screenplay elements in the AI generation process.",
+    "key_points": [
+      "Premise is the starting point (premise.json)",
+      "Leads to the development of the Arc (arc.json)",
+      "Finally breaks down into individual Scenes (scenes.json)"
+    ],
+    "visual_elements": "A flowchart showing three colored boxes (blue for Premise, purple for Arc, and green for Scenes) connected by arrows with icons representing files.",
+    "relationship_to_previous": "This slide connects the hierarchical structure of screenplays with a visual representation of how AI processes screenplay elements.",
+    "concepts_introduced": [
+      "Premise",
+      "Arc",
+      "Scenes"
+    ]
+  },
+  {
+    "slide_number": 6,
+    "title": "Premise Agent",
+    "main_topic": "Introduction to a chat agent that helps discuss and refine movie premises.",
+    "key_points": [
+      "A chat agent that discusses with you what your movie is about, including title, logline, and central conflict.",
+      "You can ask the agent to give ideas for the movie if you are stuck.",
+      "This chat can take a few minutes even if you specify all major elements of the movie.",
+      "This agent then creates a file premise.json."
+    ],
+    "visual_elements": "text only",
+    "relationship_to_previous": "Follows the discussion on screenplay flow by introducing a tool that aids in developing the initial premise.",
+    "concepts_introduced": [
+      "Premise Agent",
+      "Logline"
+    ]
+  },
+  {
+    "slide_number": 7,
+    "title": "Premise.json",
+    "main_topic": "An overview of the JSON structure used to define a movie premise.",
+    "key_points": [
+      "Contains project ID, title, writers, source script, format notes, logline, genre, and themes.",
+      "Illustrates how the logline sets the stage for the story's primary conflict and themes."
+    ],
+    "visual_elements": "A code block displaying a JSON structure outlining the premise of a movie, including key attributes like project ID, title, genre, and themes.",
+    "relationship_to_previous": "Continues from the discussion about the Premise Agent by showing the output of the premise creation process.",
+    "concepts_introduced": [
+      "JSON structure",
+      "Logline"
+    ]
+  },
+  {
+    "slide_number": 8,
+    "title": "Premise.json",
+    "main_topic": "An overview of the JSON structure outlining the main elements of a movie premise.",
+    "key_points": [
+      "Central conflict details the protagonist's race against time to stop a sorcerer.",
+      "Setting includes primary locations that form the backdrop of the story.",
+      "Protagonists are defined with their roles and motivations."
+    ],
+    "visual_elements": "A code block displaying the JSON structure of a movie premise, including elements like central conflict, setting, and protagonists.",
+    "relationship_to_previous": "Continues from the overview of the JSON structure by diving into specific details of the premise including conflict and character motivations.",
+    "concepts_introduced": [
+      "Central conflict",
+      "Protagonists",
+      "Setting"
+    ]
+  },
+  {
+    "slide_number": 9,
+    "title": "Premise.json",
+    "main_topic": "An overview of the characters and their roles as defined within the JSON structure of the movie premise.",
+    "key_points": [
+      "Introduction of the protagonist, Link, and his quest to prevent Ganon's destruction of Hyrule.",
+      "Details about the antagonist, Aghanim, and his evil motivations.",
+      "Roles of key allies and their contributions to the protagonist's journey.",
+      "Stakes of the story outline the consequences of Ganon's conquest."
+    ],
+    "visual_elements": "A code block displaying JSON data that includes information about the protagonist, antagonist, key ally, and stakes.",
+    "relationship_to_previous": "Continues from the detailed examination of the JSON structure by focusing on character roles and motivations.",
+    "concepts_introduced": [
+      "Protagonist",
+      "Antagonist",
+      "Key Ally",
+      "Stakes"
+    ]
+  },
+  {
+    "slide_number": 10,
+    "title": "Arc Agent",
+    "main_topic": "Introduction to an agent that facilitates discussion and drafting of movie arcs.",
+    "key_points": [
+      "A chat agent that discusses your movie story arc, which consists of multiple acts.",
+      "Agent takes premise.json as input for context.",
+      "You direct the agent through each act creation process.",
+      "Agent generates a file named arc.json based on the discussions."
+    ],
+    "visual_elements": "text only",
+    "relationship_to_previous": "This slide extends the discussion on agents in screenplay creation by introducing the Arc Agent's role in developing the story arc.",
+    "concepts_introduced": [
+      "Arc Agent",
+      "arc.json"
+    ]
+  },
+  {
+    "slide_number": 11,
+    "title": "Arc.json",
+    "main_topic": "Details the JSON structure outlining the third act of the screenplay focusing on the climax and the conflicts faced by the protagonist.",
+    "key_points": [
+      "Describes the act involving Link's confrontation with Aghanim and Ganon.",
+      "Includes key events, summary, and dramatic questions related to the storyline."
+    ],
+    "visual_elements": "A code block displaying the JSON structure for arc.json, including various attributes such as act number, label, summary, and dramatic questions.",
+    "relationship_to_previous": "This slide follows the introduction of the Arc Agent by detailing the content generated in arc.json.",
+    "concepts_introduced": [
+      "Story climax",
+      "Dramatic question"
+    ]
+  },
+  {
+    "slide_number": 12,
+    "title": "Sequence Agent",
+    "main_topic": "Overview of an automated agent that writes movie sequences for each act.",
+    "key_points": [
+      "An automated agent (no chat) that writes sequences of the movie for each act.",
+      "Inputs include Premise.json and arc.json, along with prior sequences.",
+      "Primary elements include the goal, key locations, and the exit beat."
+    ],
+    "visual_elements": "text only",
+    "relationship_to_previous": "Follows the introduction of the arc creation process by detailing the sequence generation role.",
+    "concepts_introduced": [
+      "Sequence Agent",
+      "Sequence elements"
+    ]
+  },
+  {
+    "slide_number": 13,
+    "title": "Sequence.json",
+    "main_topic": "An overview of the JSON structure defining a movie sequence within the screenplay.",
+    "key_points": [
+      "Introduces sequence elements including ID, title, act number, and goal.",
+      "Describes key locations and emotional tone framing the sequence.",
+      "Details the exit beat summarizing the protagonist's actions."
+    ],
+    "visual_elements": "A code block displaying the JSON structure for sequence.json, including attributes such as id, title, goal, key locations, and exit beat.",
+    "relationship_to_previous": "Continues from the previous slide on the Sequence Agent by showcasing the specific structure and content of a sequence.",
+    "concepts_introduced": [
+      "Sequence elements",
+      "Exit beat"
+    ]
+  },
+  {
+    "slide_number": 14,
+    "title": "Scene Agent",
+    "main_topic": "Introduction to an automated agent that writes detailed scenes for each sequence of the movie.",
+    "key_points": [
+      "An automated agent (no chat) that writes of the movie for each sequence",
+      "Inputs include various JSON files that provide context for the scene generation",
+      "Primary scene elements include the slug line and blocks of actions and dialogues"
+    ],
+    "visual_elements": "text only",
+    "relationship_to_previous": "Follows the overview of the Sequence Agent by detailing the next phase of screenplay creation.",
+    "concepts_introduced": [
+      "Scene Agent",
+      "Primary scene elements"
+    ]
+  },
+  {
+    "slide_number": 15,
+    "title": "Scenes.json",
+    "main_topic": "An overview of the JSON structure defining scenes within a screenplay.",
+    "key_points": [
+      "Contains detailed scene elements such as slug lines, actions, and dialogues.",
+      "Illustrates how individual scenes contribute to the overall narrative of the movie."
+    ],
+    "visual_elements": "A code block depicting the JSON structure for scenes.json, including attributes like scene ID, slug line, and blocks of actions and dialogues.",
+    "relationship_to_previous": "Follows the introduction of the Scene Agent by showcasing the specific structure and content of scenes.",
+    "concepts_introduced": [
+      "Scenes.json",
+      "Blocks of actions and dialogues"
+    ]
+  },
+  {
+    "slide_number": 16,
+    "title": "Enhancement Agents",
+    "main_topic": "Strategies for improving the screenplay generation process through enhancement agents.",
+    "key_points": [
+      "We can improve the agentic flow by using agents to enhance intermediate outputs.",
+      "Write better sequences or scenes.",
+      "Clean up the premise.",
+      "Make the arc more creative."
+    ],
+    "visual_elements": "An illustration showing a flowchart with colored boxes labeled 'Premise,' 'Arc,' and 'Scenes,' connected by arrows, along with icons representing files.",
+    "relationship_to_previous": "This slide builds on previous discussions about agents in screenplay creation by introducing how enhancement agents can optimize the process.",
+    "concepts_introduced": [
+      "Enhancement agents",
+      "Agentic flow"
+    ]
+  },
+  {
+    "slide_number": 17,
+    "title": "Generalizing to Other Documents",
+    "main_topic": "Application of hierarchical structures in generating various long text documents.",
+    "key_points": [
+      "By modifying the agent prompts, this hierarchical approach can be applied to different long text documents.",
+      "Examples include books, podcasts, songs, lectures, and business plans."
+    ],
+    "visual_elements": "A structured table categorizing types of documents alongside their respective components like premise, arc, sequence, and scene.",
+    "relationship_to_previous": "This slide extends the discussion on screenplay elements by illustrating how similar organizational structures apply to other forms of documentation.",
+    "concepts_introduced": [
+      "Hierarchical structure in documents",
+      "Document categories"
+    ]
+  },
+  {
+    "slide_number": 18,
+    "title": "Coding Session",
+    "main_topic": "Instructions for writing a screenplay using the Awesome-O framework.",
+    "key_points": [
+      "Write a short screenplay using Awesome-O.",
+      "Add enhancement agents to the agentic flow.",
+      "Modify Awesome-O for different documents."
+    ],
+    "visual_elements": "A flowchart showing Premise, Arc, and Scenes, each labeled accordingly, with icons representing agents.",
+    "relationship_to_previous": "This slide serves as a practical application following the discussion of enhancement agents.",
+    "concepts_introduced": [
+      "Awesome-O",
+      "Enhancement agents"
+    ]
+  }
+]

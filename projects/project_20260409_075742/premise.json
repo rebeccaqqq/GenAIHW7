@@ -1,0 +1,22 @@
+{
+  "thesis": "The integration of AI into the screenplay writing process enhances creativity while facing challenges in maintaining coherence and narrative structure.",
+  "scope": "The lecture covers the role of AI in generating screenplays, including the hierarchical structure, agent-based workflow, and JSON data structures, while explicitly leaving out detailed discussions on film production and performance aspects.",
+  "learning_objectives": [
+    "By the end, students will be able to identify the key elements of screenplay structures relevant to AI generation.",
+    "By the end, students will be able to describe the functionalities of various AI agents used in screenplay development.",
+    "By the end, students will be able to apply AI methods to create long form documents beyond screenplays."
+  ],
+  "target_audience": "This lecture is designed for students and professionals interested in screenwriting and AI technology, with a foundational understanding of narrative structures.",
+  "prerequisite_knowledge": [
+    "basic understanding of screenplay writing",
+    "familiarity with JSON data structures"
+  ],
+  "core_question": "How can AI transform the screenplay writing process while addressing inherent challenges in long-form narrative coherence?",
+  "significance": "As AI technology rapidly advances, understanding its implications on creative writing and storytelling in the film industry is crucial for future content creators.",
+  "key_terms": [
+    "AI Screenwriting",
+    "Context Drift",
+    "Agentic Flow",
+    "Hierarchical Structure"
+  ]
+}
